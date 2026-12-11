@@ -1,0 +1,16 @@
+ul {
+    padding-left: 0;
+}
+
+li {
+    position: relative;
+    list-style-type: none;
+}
+
+h3 {
+    position: static;
+    width: 100%;
+    margin: 1rem 0 0.3rem 0;
+    text-align: left;
+    color: #ffffff50;
+}

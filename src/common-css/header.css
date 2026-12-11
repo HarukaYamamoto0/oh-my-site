@@ -1,0 +1,37 @@
+header {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--header-bg-color);
+    width: 100%;
+    height: fit-content;
+    position: relative;
+    justify-content: center;
+}
+
+#meta {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+h1 {
+    font-size: 18px;
+    line-height: 1.4;
+    color: inherit !important;
+}
+
+#access-my-github {
+    height: 2rem;
+}
+
+nav a {
+    font-family: 'Roboto', sans-serif;
+    padding: 0.25rem 0.5rem;
+    margin-right: 0.5rem;
+    color: var(--color);
+    background-color: #00000040;
+}
+
+.current-item {
+    background-color: #00000090;
+}

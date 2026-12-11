@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="fcd80993-40a4-47f8-9be7-832e62e41000" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dictionaries/project.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/assets/icons/github-mark-white.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/assets/images/unwrap_everywhere.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/blog/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/blog/styles.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/common-css/all.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/common-css/footer.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/common-css/header.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/guestbook/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/guestbook/styles.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/styles.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test.html" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="CSS File" />
+        <option value="HTML File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="2.373220296253837E-4" />
+      <entry key="MS500" value="0.42893346577105534" />
+      <entry key="S2" value="2.118900413796858" />
+      <entry key="S5" value="3.6289898936442535" />
+      <entry key="S10" value="4.63946620472365" />
+      <entry key="S30" value="6.222578019635364" />
+      <entry key="S60" value="7.420440856827361" />
+      <entry key="M2" value="10.509277608578438" />
+      <entry key="M5" value="25.299175789504744" />
+      <entry key="M10" value="45.35074132736343" />
+      <entry key="M15" value="59.37787207714292" />
+      <entry key="M30" value="90.98484075857458" />
+      <entry key="H1" value="148.06690019248106" />
+      <entry key="H2" value="233.2775253587606" />
+      <entry key="H4" value="317.80417984510854" />
+      <entry key="D1" value="430.68918967653104" />
+      <entry key="W1" value="455.64735193159265" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0000000096287789" />
+      <entry key="MS500" value="1.0249295388162567" />
+      <entry key="S2" value="1.4016134159763518" />
+      <entry key="S5" value="1.8861693487570452" />
+      <entry key="S10" value="2.648821242604852" />
+      <entry key="S30" value="4.869412805519737" />
+      <entry key="S60" value="6.504054942768093" />
+      <entry key="M2" value="9.117008508860728" />
+      <entry key="M5" value="17.372628618584965" />
+      <entry key="M10" value="25.803772570237268" />
+      <entry key="M15" value="30.67736585235814" />
+      <entry key="M30" value="40.34884474645939" />
+      <entry key="H1" value="60.47633948347211" />
+      <entry key="H2" value="95.8348648125421" />
+      <entry key="H4" value="133.42897668393186" />
+      <entry key="D1" value="185.33513511657912" />
+      <entry key="W1" value="196.9670868836352" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.006477872906237615" />
+      <entry key="MS500" value="0.7855741365769896" />
+      <entry key="S2" value="3.0526650907287762" />
+      <entry key="S5" value="5.1837743301295385" />
+      <entry key="S10" value="7.048641098191723" />
+      <entry key="S30" value="10.930710813299655" />
+      <entry key="S60" value="13.807794430406481" />
+      <entry key="M2" value="19.534121611654992" />
+      <entry key="M5" value="42.585577132342664" />
+      <entry key="M10" value="71.08250515505479" />
+      <entry key="M15" value="89.99500806829288" />
+      <entry key="M30" value="131.2902438954335" />
+      <entry key="H1" value="208.50765265890288" />
+      <entry key="H2" value="329.08302183175965" />
+      <entry key="H4" value="451.2125013810491" />
+      <entry key="D1" value="616.0195337255069" />
+      <entry key="W1" value="652.6137115938359" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3N88J6UIL0RdC9UhdCzzAi96sl2" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;bun&quot;,
+    &quot;js.debugger.nextJs.config.created.client&quot;: &quot;true&quot;,
+    &quot;js.debugger.nextJs.config.created.server&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/harukadev/WebstormProjects/oh-my-site/src/questbook&quot;,
+    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_interpreter_path&quot;: &quot;/home/harukadev/.config/JetBrains/WebStorm2026.2/node/versions/26.10.0/bin/node&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;/home/harukadev/.bun/bin/bun&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;settings.javascript.runtime&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;/home/harukadev/WebstormProjects/oh-my-site/node_modules/typescript/lib&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/questbook" />
+      <recent name="$PROJECT_DIR$/public/assets/images" />
+      <recent name="$PROJECT_DIR$/src/common-css" />
+      <recent name="$PROJECT_DIR$/src/blog" />
+      <recent name="$PROJECT_DIR$/assets/icons" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/questbook" />
+      <recent name="$PROJECT_DIR$/src" />
+      <recent name="$PROJECT_DIR$/public" />
+    </key>
+  </component>
+  <component name="RunManager" selected="npm.Next.js: server-side">
+    <configuration name="Next.js: debug client-side" type="JavascriptDebugType" uri="http://localhost:3000/">
+      <method v="2" />
+    </configuration>
+    <configuration name="Next.js: server-side" type="js.build_tools.npm">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="dev" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.348" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="fcd80993-40a4-47f8-9be7-832e62e41000" name="Changes" comment="" />
+      <created>1792585484716</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1792585484716</updated>
+      <workItem from="1792585485775" duration="64000" />
+      <workItem from="1796617262248" duration="1805000" />
+      <workItem from="1796619077809" duration="2077000" />
+      <workItem from="1796621159473" duration="3933000" />
+      <workItem from="1796664707180" duration="311000" />
+      <workItem from="1796728576117" duration="749000" />
+      <workItem from="1796730528582" duration="2311000" />
+      <workItem from="1796792941647" duration="59000" />
+      <workItem from="1796793005843" duration="828000" />
+      <workItem from="1796958978980" duration="648000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

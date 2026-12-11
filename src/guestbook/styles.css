@@ -1,0 +1,10 @@
+.guestbook {
+    width: 100%;
+}
+
+.guestbook iframe {
+    display: block;
+    width: 100%;
+    height: 650px;
+    background: var(--background);
+}
